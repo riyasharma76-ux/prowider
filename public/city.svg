@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 310">
+<defs>
+<pattern id="grid" width="100" height="50" patternUnits="userSpaceOnUse"><path d="M0 25 50 0 100 25 50 50Z" fill="none" stroke="#57aaa3" opacity=".23"/></pattern>
+<g id="house" stroke="#93e9ce" stroke-width="1.5" stroke-linejoin="round">
+<path d="M0 0v-55l38-19 38 19V0L38 19Z" fill="#145756"/><path d="M0-55l38 19 38-19-38-19Z" fill="#52b99f"/><path d="M38-36V19L76 0V-55Z" fill="#207572"/>
+<path d="M8-40l22 11m-22 1 22 11m-22 1 22 11m16-23 22-11M46-16l22-11M46-4l22-11" stroke-width="4"/></g>
+<g id="pin"><path d="M0 0Q-23-24-23-39a23 23 0 1 1 46 0Q23-24 0 0" fill="#b9f696"/><circle cy="-39" r="9" fill="#104542"/></g>
+</defs>
+<path fill="url(#grid)" d="M0 120 250 0 500 120V310H0Z"/>
+<path d="M-20 160 250 295 540 150M-30 240 242 104 520 243M250 295v20" stroke="#297472" stroke-width="14" fill="none"/>
+<path d="M250 260 76 173 250 86 424 173 250 260V86" fill="none" stroke="#b9f696" stroke-dasharray="5 6" stroke-width="2"/>
+<use href="#house" x="38" y="154"/><use href="#house" x="212" y="110"/><use href="#house" x="386" y="154"/>
+<use href="#pin" x="76" y="75"/><use href="#pin" x="424" y="75"/>
+<use href="#pin" transform="translate(250 32) scale(.5)"/><circle cx="250" cy="259" r="24" fill="#b9f696" opacity=".2"/><circle cx="250" cy="259" r="8" fill="#c1ffa2"/>
+<use href="#pin" transform="translate(250 243) scale(1.42)"/>
+</svg>
